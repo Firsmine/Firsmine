@@ -15,7 +15,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=firsmine&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-stack?username=firsmine&mode=dark&v=2026-11-11" width="100%" alt="Languages: PHP, Blade, JavaScript, Vue, CSS, HTML" />
+  <img src="https://www.gitskins.com/api/section/aqua-stack?username=firsmine&mode=dark&v=2026-11-11" width="100%" alt="Languages: PHP, Blade, Vue, JavaScript, CSS, Dart" />
 </picture>
 
 <picture>
